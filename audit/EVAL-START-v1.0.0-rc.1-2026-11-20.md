@@ -67,6 +67,10 @@ so no adjudication was needed. The three-grader rule in `PLAN.md` §5 was revise
 plus author adjudication on any ≥2-point gap, and that revision was made before the first score
 existed.
 
+**Convergence clarification (2026-12-07):** `PLAN.md` §5 still records the
+original three-grader protocol. The two-grader procedure above was a
+calibration exception; it did not amend the formal T1–T3 protocol.
+
 ### 2.1 The differences are small and each has a name
 
 **CAL-1, D1: 0.7091 vs 0.7135.** Both arms recomputed everything and both found that the

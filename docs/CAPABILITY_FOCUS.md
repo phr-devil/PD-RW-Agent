@@ -18,9 +18,10 @@ CLI/MCP contracts stable; no automatic write or authorization is added.
 
 1. Recover the existing RC installation and confirm actual Skill/CLI/MCP
    loading on the operator's workstation. No automatic upgrade.
-2. Reuse the frozen historical comparison tasks in audit/agent_comparison;
-   blind-review general host with vs without the adapter under matched
-   evidence, model, tools and budgets. Keep answer keys hidden from solvers.
+2. Reuse the frozen historical comparison tasks in audit/agent_comparison.
+   CAL-1/CAL-2 now have four non-blind calibration runs; T1–T3 are unrun.
+   Correct the disputed keys and isolate future solvers before claiming a
+   blind comparison. Keep answer keys outside solver workspaces.
 3. Prioritize observed errors in question/evidence selection, causal and
    independent evaluation, decisive probes, negative-result interpretation
    and paper-worthy contribution recovery. Use existing optional guidance
@@ -36,9 +37,11 @@ CLI/MCP contracts stable; no automatic write or authorization is added.
 
 ### A. Scientific judgment on existing frozen historical tasks (first)
 
-Use [the original comparison plan](../audit/agent_comparison/PLAN.md) and its
-existing rubric, manifests and answer format unchanged. Start with CAL-1/CAL-2,
-then T1/T2/T3 if the environment is sound. Verify the frozen local bundles
+Use [the updated comparison plan](../audit/agent_comparison/PLAN.md), its
+existing rubric, manifests and answer format. CAL-1/CAL-2 ran on 2026-11-20;
+T1/T2/T3 remain unrun and the comparison is `NOT_READY` for a scientific-gain
+claim. See [EVAL-START](../audit/EVAL-START-v1.0.0-rc.1-2026-11-20.md) for the
+isolation and key defects. Verify the frozen local bundles
 using the existing build_tasks.py --verify entry; missing private bundles or
 actual installed Skill/CLI/MCP must be reported rather than reconstructed
 from answer keys. The original A vs B comparison changes only the
@@ -91,8 +94,9 @@ gate, design a real prospective research comparison under original scope.
 
 Do not implement a second synthetic data generator or evaluator here.
 Use the existing Orchestrator tool; keep the general-host route independent
-for actual research. Neither experiment was executed by this documentation
-change.
+for actual research. The four CAL calibration runs are the only executed arms
+recorded here; no formal T1–T3 or specialist acceptance experiment was
+executed by this handoff.
 
 ## Acceptance
 
@@ -100,5 +104,5 @@ No scientific or permission regression; no redundant approval of existing
 authorized DEV; no forced repeat of a completed decisive probe; no new
 protected data access, paid calls, downloads, training or writing by this
 change. Existing UNKNOWN/INVALID/valid negative/positive distinctions remain.
-The post-RC branch is not a replacement for the frozen RC or a release.
+The post-RC work does not replace the frozen RC tag or constitute a release.
 Research gain remains NOT_MEASURED until real paired evaluation.

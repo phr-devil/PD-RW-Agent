@@ -1,8 +1,11 @@
 # PD-RW-Agent 1.0 — release candidate
 
 **Status: release candidate, feature-frozen.** Package version `1.0.0rc1`, Skill
-version `1.0.0rc1`, tag `v1.0.0-rc.1`. Nothing in this repository is merged to
-`main`; the RC lives on `rc/v1.0-integration` and is mergeable as one history.
+version `1.0.0rc1`, tag `v1.0.0-rc.1`. This page records the frozen RC
+acceptance. Its history is now included in `main`; the tag remains the exact RC
+snapshot. Later non-blind calibration runs and unresolved evaluation defects
+are recorded separately in
+[`EVAL-START`](../audit/EVAL-START-v1.0.0-rc.1-2026-11-20.md).
 
 **What it is, before what it does.** PD-RW-Agent is a component that WorkBuddy
 loads — Skill, CLI, optional stdio MCP server. It is not an LLM and it does not
@@ -236,7 +239,8 @@ so acceptance ran through the CLI), `artifact_links_verified` (still `false`),
    algorithm design, `T3` evidence validity and paper contribution). Each has a
    manifest with per-file hashes, a prompt, an exclusion list and a hidden answer;
    the copied project bytes stay local because this repository is public.
-   Prepared and verified; **not run**.
+   Prepared and verified; **not run at the RC freeze**. CAL-1/CAL-2 were later
+   run as non-blind calibration; formal T1–T3 remain unrun (see EVAL-START).
 
 ---
 

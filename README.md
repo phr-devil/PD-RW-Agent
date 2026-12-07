@@ -1,7 +1,8 @@
 # PD-RW-Agent
 
-> **Post-RC development branch — capability focus.** This branch preserves the
-> frozen RC baseline; it is not a new release or a validated improvement.
+> **Post-RC convergence — capability focus.** `main` includes the frozen RC
+> history and later evaluation records; the `v1.0.0-rc.1` tag remains the RC
+> snapshot. This is not a new release or a validated improvement.
 > PD-RW-Agent enhances a general-purpose research host (WorkBuddy/Codex).
 > [PD-RW-Orchestrator](https://github.com/phr-devil/PD-RW-Orchestrator) owns
 > external specialist-project selection and integration; PD-RW-Experience
@@ -44,6 +45,12 @@
 > [Preservation map](docs/DECISION_COVERAGE.md) ·
 > [Feedback contract](docs/EXPERIMENT_FEEDBACK_LINK.md).
 > Real research gain, Token and wall-clock savings remain `NOT_MEASURED`.
+
+> **Evaluation handoff:** CAL-1 and CAL-2 have four recorded calibration runs,
+> but execution was not blind and their keys need correction. Formal T1–T3
+> were not run. The comparison is **NOT_READY** for a scientific-gain claim;
+> see [EVAL-START](audit/EVAL-START-v1.0.0-rc.1-2026-11-20.md) and the
+> [updated plan](audit/agent_comparison/PLAN.md).
 
 ## Release notes (newest first; the release above is the current one)
 
@@ -349,7 +356,7 @@ python skills/pd-rw-research/scripts/context.py route --workflow-root "D:/path/t
 | [skills/pd-rw-research/scripts/bridge.py](skills/pd-rw-research/scripts/bridge.py) | Read-only `doctor` and `resume` JSON commands |
 | [skills/pd-rw-research/scripts/context.py](skills/pd-rw-research/scripts/context.py) | Legacy live rule routing and advisory/delivery checker wrappers |
 | [src/pdrw_agent/](src/pdrw_agent/) | Shared Python runtime: explicit registered projects, rules, evidence, memory, dedup |
-| [src/pdrw_agent/integrations/mcp_server.py](src/pdrw_agent/integrations/mcp_server.py) | Eleven bounded MCP tools: nine read-only and two private-receipt metadata writes; no scientific record writer |
+| [src/pdrw_agent/integrations/mcp_server.py](src/pdrw_agent/integrations/mcp_server.py) | 24 defined MCP tools, exposed by `minimal`/`research`/`diagnostic` profiles (11/21/24); two private-receipt metadata writes, no scientific record writer |
 | [docs/RUNTIME_AND_MCP.md](docs/RUNTIME_AND_MCP.md) | Windows setup, CLI usage and WorkBuddy stdio configuration |
 | [docs/ROADMAP.md](docs/ROADMAP.md) | Delivery stages, acceptance criteria and explicit non-goals |
 | [docs/V05_EXECUTION.md](docs/V05_EXECUTION.md) | v0.5 operator/AI contract, receipt recovery and trusted write limitations |

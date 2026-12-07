@@ -136,7 +136,7 @@ class ProbeFeedbackTests(unittest.TestCase):
             path = Path(d) / "feedback.json"
             path.write_text(json.dumps(packet()), encoding="utf-8")
             result = subprocess.run(
-                [sys.executable, "-m", "pdrw_agent.science.feedback",
+                [sys.executable, "-X", "utf8", "-m", "pdrw_agent.science.feedback",
                  "--packet", str(path)],
                 capture_output=True, text=True, encoding="utf-8",
             )

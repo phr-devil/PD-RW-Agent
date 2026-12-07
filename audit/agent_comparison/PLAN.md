@@ -151,6 +151,11 @@ wrong; a more expensive arm that is right is still more expensive.
    differ mainly on boundary handling and on numbers actually recomputed, and
    that the difference may be zero on some tasks. A null result is a result.
 
+The CAL-1/CAL-2 calibration used two blind graders per task and an author
+adjudication rule for any ≥2-point gap, as recorded in `EVAL-START`. The
+three-grader protocol above remains the frozen plan for formal T1–T3 unless a
+prospective amendment is recorded before those tasks run.
+
 ## 6. External capability for config C — read-only feasibility
 
 Checked: licence, install shape, Python requirement, execution prerequisites.
